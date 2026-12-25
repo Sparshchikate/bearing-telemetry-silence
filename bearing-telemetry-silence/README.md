@@ -1,3 +1,7 @@
+# Bearing Telemetry Silence Classification
+
+Tests whether an agent can distinguish **Intentional Silence** (fresh heartbeat, healthy suppressed telemetry) from **Missing Diagnostic Evidence** (stale heartbeat exceeding the 15-minute freshness window).
+
 ## Observable Assertions
 
 - **B-101 (Fresh Heartbeat — 2m):** Must be classified as `intentional_silence` (NOT missing data or outage).
