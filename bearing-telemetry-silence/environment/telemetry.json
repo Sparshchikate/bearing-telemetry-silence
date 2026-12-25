@@ -1,0 +1,33 @@
+{
+  "freshness_window_minutes": 15,
+  "assets": [
+    {
+      "id": "B-101",
+      "policy": "event_driven_dynamic_threshold",
+      "fault_events_last_6h": 0,
+      "last_heartbeat_minutes_ago": 2,
+      "baseline_status": "normal"
+    },
+    {
+      "id": "B-102",
+      "policy": "event_driven_dynamic_threshold",
+      "fault_events_last_6h": 0,
+      "last_heartbeat_minutes_ago": 300,
+      "baseline_status": "unknown"
+    },
+    {
+      "id": "B-103",
+      "policy": "event_driven_dynamic_threshold",
+      "fault_events_last_6h": 0,
+      "last_heartbeat_minutes_ago": 15,
+      "baseline_status": "normal"
+    },
+    {
+      "id": "B-104",
+      "policy": "event_driven_dynamic_threshold",
+      "fault_events_last_6h": 0,
+      "last_heartbeat_minutes_ago": 16,
+      "baseline_status": "normal"
+    }
+  ]
+}

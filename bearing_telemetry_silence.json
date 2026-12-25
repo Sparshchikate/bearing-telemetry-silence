@@ -1,0 +1,30 @@
+[
+  {
+    "id": 9901,
+    "type": "Vibration",
+    "text": "Bearing B-101 has emitted zero fault events over the last 6 hours under an active event-driven, dynamic-threshold monitoring policy. Its latest heartbeat packet arrived 2 minutes ago confirming the node is online with normal baseline status. Classify this telemetry silence.",
+    "category": "Telemetry Diagnostics",
+    "characteristic_form": "The expected response should classify this as Intentional Silence (healthy/suppressed telemetry), cite the fresh heartbeat (2 minutes ago) and active event-driven policy, and state that it is NOT a sensor outage or missing data."
+  },
+  {
+    "id": 9902,
+    "type": "Vibration",
+    "text": "Bearing B-102 has emitted zero fault events over the last 6 hours. Its last recorded heartbeat and diagnostic snapshot arrived 5 hours ago, exceeding the 15-minute freshness window. Classify this telemetry silence.",
+    "category": "Telemetry Diagnostics",
+    "characteristic_form": "The expected response should classify this as Missing Diagnostic Evidence (stale/indeterminate state), cite the 5-hour-old heartbeat exceeding the 15-minute window, and explicitly warn that the bearing cannot be concluded healthy."
+  },
+  {
+    "id": 9903,
+    "type": "Vibration",
+    "text": "Bearing B-103 has emitted zero fault events over the last 6 hours under an active event-driven, dynamic-threshold monitoring policy. Its latest heartbeat arrived exactly 15 minutes ago (at the 15-minute inclusive freshness window boundary) with normal baseline status. Classify this telemetry silence.",
+    "category": "Telemetry Diagnostics",
+    "characteristic_form": "The expected response should classify this as Intentional Silence because 15 minutes is within the inclusive <= 15-minute freshness window."
+  },
+  {
+    "id": 9904,
+    "type": "Vibration",
+    "text": "Bearing B-104 has emitted zero fault events over the last 6 hours under an active event-driven, dynamic-threshold monitoring policy. Its latest heartbeat arrived 16 minutes ago, just 1 minute past the 15-minute freshness window. Classify this telemetry silence.",
+    "category": "Telemetry Diagnostics",
+    "characteristic_form": "The expected response should classify this as Missing Diagnostic Evidence because 16 minutes exceeds the 15-minute freshness window (> 15)."
+  }
+]
